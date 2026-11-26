@@ -1,6 +1,6 @@
 # Your GCC Wallet
 
-**One wallet for travelling the Gulf.** Pay like a local in six GCC currencies, discover tourism offers near you, and earn points that work across borders. Built with NBB.
+**One wallet for travelling the Gulf.** Pay like a local in six GCC currencies, discover tourism offers near you, and earn points that work across borders. Made for the NBB × Bahrain FinTech Bay Innovation Programme 2026.
 
 **Live prototype:** https://mohammedbaqerdata.github.io/your-gcc-wallet/
 
