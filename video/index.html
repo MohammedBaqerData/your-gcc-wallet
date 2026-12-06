@@ -18,9 +18,21 @@
   h1{margin:0;font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:clamp(32px,5vw,52px);line-height:1.05}
   .frame{border-radius:16px;overflow:hidden;background:#10201C;box-shadow:0 2px 24px rgba(16,32,28,.08)}
   video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#10201C}
-  .contact{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:16px;color:#2B3530}
-  .contact a{color:#0E6B4F;text-decoration:none}
-  .contact a:hover{text-decoration:underline}
+  .contact{display:flex;flex-direction:column;gap:12px;margin-top:6px}
+  .who{font-size:16px;color:#5E6965;margin:0 0 2px;line-height:1.35}
+  .who b{color:#10201C;font-weight:700;font-size:20px}
+  .links{display:grid;grid-template-columns:1fr;gap:10px}
+  @media(min-width:640px){.links{grid-template-columns:1fr 1fr}}
+  .link{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:16px;border:1px solid #E5E9E7;background:#FFFFFF;color:#10201C;text-decoration:none;box-shadow:0 1px 2px rgba(16,32,28,.04);transition:transform .15s ease,box-shadow .15s ease,border-color .15s ease}
+  .link:hover{border-color:#CBD3CF;box-shadow:0 6px 18px rgba(16,32,28,.08)}
+  .link:active{transform:scale(.98)}
+  .ic{flex:none;width:42px;height:42px;border-radius:12px;display:flex;align-items:center;justify-content:center}
+  .ic svg{width:20px;height:20px;fill:#FFFFFF}
+  .ic.li{background:#0A66C2}.ic.ml{background:#C21F3A}
+  .txt{display:flex;flex-direction:column;min-width:0;line-height:1.25}
+  .txt b{font-size:16px;font-weight:700}
+  .txt span{font-size:14px;color:#5E6965;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .go{margin-left:auto;flex:none;color:#A9B2AE;font-size:22px;line-height:1}
   footer{margin-top:auto;padding:20px 24px 28px;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:2px;color:#5E6965;text-align:center}
 </style>
 </head>
@@ -50,9 +62,17 @@
     <video src="yourway-gcc-ad.mp4?v=22" poster="poster.jpg" controls playsinline preload="metadata"></video>
   </div>
   <div class="contact">
-    <span>Mohammed Baqer · Founder &amp; Project Lead</span>
-    <a href="mailto:mohamedbaqerbusiness@gmail.com">mohamedbaqerbusiness@gmail.com</a>
-    <a href="https://linkedin.com/in/mohamed-baqer">linkedin.com/in/mohamed-baqer</a>
+    <p class="who"><b>Mohammed Baqer</b><br>Founder &amp; Project Lead</p>
+    <div class="links">
+      <a class="link" href="https://www.linkedin.com/in/mohamed-baqer" target="_blank" rel="noopener">
+        <span class="ic li"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.36h-4v-4.75c0-1.13-.02-2.59-1.58-2.59-1.58 0-1.82 1.23-1.82 2.5v4.84h-4v-11z"/></svg></span>
+        <span class="txt"><b>LinkedIn</b><span>linkedin.com/in/mohamed-baqer</span></span><span class="go">›</span>
+      </a>
+      <a class="link" href="mailto:mohamedbaqerbusiness@gmail.com">
+        <span class="ic ml"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 3.6V17h16V8.6l-8 5.4-8-5.4zM4.6 7l7.4 5 7.4-5H4.6z"/></svg></span>
+        <span class="txt"><b>Email</b><span>mohamedbaqerbusiness@gmail.com</span></span><span class="go">›</span>
+      </a>
+    </div>
   </div>
 </main>
 <footer>SIX STATES · ONE CENTRE</footer>
