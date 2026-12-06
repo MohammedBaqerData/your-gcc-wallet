@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Way GCC · See it in action</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Instrument+Serif:ital@1&family=DM+Mono&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;background:#FFFFFF;color:#10201C;font-family:'Outfit',sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center}
+  header{width:100%;max-width:1100px;padding:28px 24px 0;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .lockup{display:flex;align-items:center;gap:12px}
+  .word{font-size:28px;letter-spacing:-0.6px;line-height:1}
+  .word b{font-weight:700}.word span{color:#5E6965}
+  .label{font-family:'DM Mono',monospace;font-size:12px;letter-spacing:2px;color:#5E6965}
+  main{width:100%;max-width:1100px;padding:28px 24px 40px;display:flex;flex-direction:column;gap:20px}
+  h1{margin:0;font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;font-size:clamp(32px,5vw,52px);line-height:1.05}
+  .frame{border-radius:16px;overflow:hidden;background:#10201C;box-shadow:0 2px 24px rgba(16,32,28,.08)}
+  video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#10201C}
+  .contact{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:16px;color:#2B3530}
+  .contact a{color:#0E6B4F;text-decoration:none}
+  .contact a:hover{text-decoration:underline}
+  footer{margin-top:auto;padding:20px 24px 28px;font-family:'DM Mono',monospace;font-size:12px;letter-spacing:2px;color:#5E6965;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <div class="lockup">
+    <svg width="34" height="44" viewBox="0 0 100 130" role="img" aria-label="Your Way GCC logo">
+      <path d="M50 126 L16.5 78 A44 44 0 1 1 83.5 78 Z" fill="#10201C"/>
+      <line x1="50" y1="122" x2="27" y2="72" stroke="#FFFFFF" stroke-width="2.2"/>
+      <line x1="50" y1="122" x2="50" y2="80" stroke="#FFFFFF" stroke-width="2.2"/>
+      <line x1="50" y1="122" x2="73" y2="72" stroke="#FFFFFF" stroke-width="2.2"/>
+      <circle cx="50" cy="50" r="35" fill="#FFFFFF"/>
+      <circle cx="50" cy="50" r="31" fill="#10201C"/>
+      <circle cx="50" cy="50" r="24" fill="#FFFFFF"/>
+      <line x1="50" y1="26" x2="50" y2="74" stroke="#10201C" stroke-width="3"/>
+      <line x1="29.2" y1="38" x2="70.8" y2="62" stroke="#10201C" stroke-width="3"/>
+      <line x1="70.8" y1="38" x2="29.2" y2="62" stroke="#10201C" stroke-width="3"/>
+      <circle cx="50" cy="50" r="4.5" fill="#F5B32E" stroke="#10201C" stroke-width="1.5"/>
+    </svg>
+    <div class="word"><b>yourway</b> <span>gcc</span></div>
+  </div>
+  <div class="label">SEE IT IN ACTION</div>
+</header>
+<main>
+  <h1>One guide for the whole Gulf</h1>
+  <div class="frame">
+    <video src="yourway-gcc-ad.mp4" poster="poster.jpg" controls playsinline preload="metadata"></video>
+  </div>
+  <div class="contact">
+    <span>Mohammed Baqer · Founder &amp; Project Lead</span>
+    <a href="mailto:mohamedbaqerbusiness@gmail.com">mohamedbaqerbusiness@gmail.com</a>
+    <a href="https://linkedin.com/in/mohamed-baqer">linkedin.com/in/mohamed-baqer</a>
+  </div>
+</main>
+<footer>SIX STATES · ONE CENTRE</footer>
+</body>
+</html>
