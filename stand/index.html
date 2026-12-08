@@ -5,124 +5,51 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Your Way stand">
 <meta name="theme-color" content="#FFFFFF">
 <title>Your Way GCC · GITEX Global 2026</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=DM+Mono&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Instrument+Serif:ital@0;1&family=DM+Mono&display=swap" rel="stylesheet">
 <style>
-  :root{--ink:#10201C;--coral:#FF5B3A;--gold:#F5B32E;--red:#C21F3A;--mute:#5E6965;--line:#E5E9E7}
+  :root{--ink:#10201C;--coral:#FF5B3A;--mute:#5E6965;--line:#E5E9E7}
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;height:100%;background:#FFFFFF;color:var(--ink);font-family:Outfit,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow:hidden;-webkit-user-select:none;user-select:none}
-  .stage{height:100%;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top) + 2.6vh) 3.2vw calc(env(safe-area-inset-bottom) + 2.4vh)}
-  header{display:flex;align-items:center;justify-content:space-between}
-  .brand{display:flex;align-items:center;gap:1.1vw}
-  .mark{height:5.4vh;width:auto;display:block}
-  .wm{margin:0;font-size:3.6vh;letter-spacing:-.03em;line-height:1}
-  .wm b{font-weight:800} .wm span{color:var(--coral);font-weight:400}
-  .kick{margin:0;font-family:"DM Mono",ui-monospace,monospace;font-size:1.5vh;letter-spacing:.22em;color:var(--mute);text-transform:uppercase}
-  .body{flex:1;min-height:0;display:flex;gap:3vw;margin-top:2.6vh}
-  .left{flex:1.35;min-width:0;display:flex;flex-direction:column;justify-content:center}
-  h1{margin:0;font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:6.4vh;line-height:1;letter-spacing:-.01em}
-  h1 em{color:var(--coral)}
-  .sub{margin:1.4vh 0 2.6vh;font-size:2.1vh;line-height:1.4;color:var(--mute);max-width:52ch}
-  .film{position:relative;border-radius:2.4vh;overflow:hidden;background:#FFFFFF;box-shadow:0 2.4vh 5vh rgba(16,32,28,.16),0 0 0 1px var(--line)}
-  .film video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#FFFFFF}
-  .film::after{content:"";position:absolute;left:0;right:0;bottom:0;height:.6vh;background:linear-gradient(90deg,var(--coral),var(--gold))}
-  .pills{display:flex;gap:1vw;margin-top:2.2vh;flex-wrap:wrap}
-  .pill{padding:.9vh 1.4vw;border-radius:99px;background:#F4F6F5;font-size:1.7vh;font-weight:600;color:var(--ink)}
-  .pill i{font-style:normal;color:var(--coral)}
-  .right{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center;gap:1.8vh}
-  .scan{margin:0 0 .4vh;font-family:"DM Mono",ui-monospace,monospace;font-size:1.5vh;letter-spacing:.22em;color:var(--coral);text-transform:uppercase}
-  .card{display:flex;align-items:center;gap:1.8vw;padding:1.6vh 1.6vw;border-radius:2.4vh;border:1px solid var(--line);background:#FFFFFF;box-shadow:0 .4vh 1.6vh rgba(16,32,28,.05)}
-  .card img{flex:none;width:19vh;height:19vh;display:block;image-rendering:pixelated}
-  .ct{display:flex;flex-direction:column;gap:.6vh;min-width:0}
-  .tag{display:inline-flex;align-items:center;gap:.7vw;font-size:1.5vh;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mute)}
-  .dot{width:3.4vh;height:3.4vh;border-radius:1vh;display:inline-flex;align-items:center;justify-content:center}
-  .dot svg{width:1.9vh;height:1.9vh;fill:#FFFFFF}
-  .d1{background:var(--coral)} .d2{background:#0A66C2} .d3{background:var(--red)}
-  .ct b{font-size:3vh;font-weight:700;letter-spacing:-.02em;line-height:1.05}
-  .ct span{font-size:1.8vh;color:var(--mute);line-height:1.3}
-  footer{display:flex;align-items:center;justify-content:space-between;margin-top:2.2vh;padding-top:1.8vh;border-top:1px solid var(--line)}
-  .who{margin:0;font-size:1.9vh;color:var(--mute)} .who b{color:var(--ink)}
-  .partner{display:flex;align-items:center;gap:1vw}
-  .partner p{margin:0;font-family:"DM Mono",ui-monospace,monospace;font-size:1.3vh;letter-spacing:.2em;color:#8A938F;text-transform:uppercase}
-  .partner img{height:2.8vh;display:block}
-  @media (orientation:portrait){
-    .body{flex-direction:column;gap:2.4vh}
-    .left,.right{flex:none}
-    .card img{width:13vh;height:13vh}
-  }
+  .stage{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:calc(env(safe-area-inset-top) + 3vh) 4vw calc(env(safe-area-inset-bottom) + 3vh)}
+  .brand{display:flex;align-items:center;gap:1.2vw}
+  .mark{height:7vh;width:auto;display:block}
+  .wm{margin:0;font-size:5vh;letter-spacing:-.03em;line-height:1} .wm b{font-weight:800} .wm span{color:var(--coral);font-weight:400}
+  h1{margin:2.4vh 0 0;font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:5.4vh;line-height:1}
+  .scan{margin:4.5vh 0 2.4vh;font-family:"DM Mono",ui-monospace,monospace;font-size:1.7vh;letter-spacing:.24em;color:var(--coral);text-transform:uppercase}
+  .row{display:flex;gap:2.4vw;justify-content:center;width:100%}
+  .card{flex:1;max-width:32vw;display:flex;flex-direction:column;align-items:center;padding:3vh 2vw 2.8vh;border-radius:3vh;border:1px solid var(--line);box-shadow:0 .6vh 2.4vh rgba(16,32,28,.06)}
+  .card img{width:28vh;height:28vh;display:block;image-rendering:pixelated}
+  .card div{display:flex;flex-direction:column;align-items:center}
+  .card b{margin-top:2.2vh;font-size:3.2vh;font-weight:700;letter-spacing:-.02em}
+  .card span{margin-top:.6vh;font-size:1.9vh;color:var(--mute)}
+  footer{margin-top:4.5vh;display:flex;align-items:center;gap:1.2vw}
+  footer p{margin:0;font-family:"DM Mono",ui-monospace,monospace;font-size:1.4vh;letter-spacing:.22em;color:#8A938F;text-transform:uppercase}
+  footer img{height:3vh;display:block}
+  @media (orientation:portrait){ .row{flex-direction:column;align-items:center;gap:2vh} .card{max-width:none;width:70vw;flex-direction:row;gap:4vw;padding:2vh 3vw;text-align:left} .card img{width:17vh;height:17vh} .card div{align-items:flex-start} .card b{margin-top:0} }
 </style>
 </head>
 <body>
 <div class="stage">
-  <header>
-    <div class="brand">
-      <svg class="mark" viewBox="12 12 176 228" aria-hidden="true"><defs><mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="250"><path d="M100,232 L163.63,148.48 A80,80 0 1 0 36.37,148.48Z" fill="#fff"/><circle cx="100" cy="100" r="67" fill="#000"/><circle cx="100" cy="100" r="61" fill="#fff"/><circle cx="100" cy="100" r="52" fill="#000"/><line x1="100" y1="100" x2="100" y2="49" stroke="#fff" stroke-width="4.2"/><line x1="100" y1="100" x2="144.2" y2="74.5" stroke="#fff" stroke-width="4.2"/><line x1="100" y1="100" x2="144.2" y2="125.5" stroke="#fff" stroke-width="4.2"/><line x1="100" y1="100" x2="100" y2="151" stroke="#fff" stroke-width="4.2"/><line x1="100" y1="100" x2="55.8" y2="125.5" stroke="#fff" stroke-width="4.2"/><line x1="100" y1="100" x2="55.8" y2="74.5" stroke="#fff" stroke-width="4.2"/><circle cx="100" cy="100" r="8.5" fill="#fff"/><line x1="100" y1="232" x2="59.89" y2="149.76" stroke="#000" stroke-width="2.4" stroke-linecap="round"/><line x1="100" y1="232" x2="100" y2="164" stroke="#000" stroke-width="2.4" stroke-linecap="round"/><line x1="100" y1="232" x2="140.11" y2="149.76" stroke="#000" stroke-width="2.4" stroke-linecap="round"/></mask></defs><rect width="200" height="250" fill="#10201C" mask="url(#m)"/><circle cx="100" cy="100" r="7" fill="#F5B32E"/></svg>
-      <p class="wm"><b>yourway</b> <span>gcc</span></p>
-    </div>
-    <p class="kick">GITEX Global 2026 · Dubai</p>
-  </header>
-
-  <div class="body">
-    <section class="left">
-      <h1>One guide for <em>the whole Gulf</em></h1>
-      <p class="sub">The guide inside, the offer at the shop door, and one wallet for your points across six countries.</p>
-      <div class="film">
-        <video id="film" src="../video/yourway-gcc-ad.mp4?v=22" poster="../video/poster.jpg" autoplay muted loop playsinline preload="auto"></video>
-      </div>
-      <div class="pills">
-        <span class="pill"><i>01</i> Guide to the door</span>
-        <span class="pill"><i>02</i> Offer at the shop</span>
-        <span class="pill"><i>03</i> One GCC wallet</span>
-      </div>
-    </section>
-
-    <section class="right">
-      <p class="scan">Scan with your phone camera</p>
-      <div class="card">
-        <img src="qr-film.png" alt="QR code: watch the film">
-        <div class="ct">
-          <span class="tag"><span class="dot d1"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z"/></svg></span>Know more</span>
-          <b>Watch it in action</b>
-          <span>The 1-minute film, with sound, on your phone.</span>
-        </div>
-      </div>
-      <div class="card">
-        <img src="qr-linkedin.png" alt="QR code: LinkedIn profile">
-        <div class="ct">
-          <span class="tag"><span class="dot d2"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3v-11zm6.5 0h3.8v1.6h.06c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.77 2.65 4.77 6.1v5.36h-4v-4.75c0-1.13-.02-2.59-1.58-2.59-1.58 0-1.82 1.23-1.82 2.5v4.84h-4v-11z"/></svg></span>Connect</span>
-          <b>LinkedIn</b>
-          <span>linkedin.com/in/mohamed-baqer</span>
-        </div>
-      </div>
-      <div class="card">
-        <img src="qr-contact.png" alt="QR code: save contact card">
-        <div class="ct">
-          <span class="tag"><span class="dot d3"><svg viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-4.4 0-8 2.2-8 5v1h16v-1c0-2.8-3.6-5-8-5z"/></svg></span>Get in touch</span>
-          <b>Save my contact</b>
-          <span>mohamedbaqerbusiness@gmail.com</span>
-        </div>
-      </div>
-    </section>
+  <div class="brand"><svg class="mark" viewBox="12 12 176 228" aria-hidden="true"><defs><mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="200" height="250"><path d="M100,232 L163.63,148.48 A80,80 0 1 0 36.37,148.48Z" fill="#fff"/><circle cx="100" cy="100" r="67" fill="#000"/><circle cx="100" cy="100" r="61" fill="#fff"/><circle cx="100" cy="100" r="52" fill="#000"/><line x1="100" y1="100" x2="100" y2="49" stroke="#fff" stroke-width="4.2"/><line x1="100" y1="100" x2="144.2" y2="74.5" stroke="#fff" stroke-width="4.2"/><line x1="100" y1="100" x2="144.2" y2="125.5" stroke="#fff" stroke-width="4.2"/><line x1="100" y1="100" x2="100" y2="151" stroke="#fff" stroke-width="4.2"/><line x1="100" y1="100" x2="55.8" y2="125.5" stroke="#fff" stroke-width="4.2"/><line x1="100" y1="100" x2="55.8" y2="74.5" stroke="#fff" stroke-width="4.2"/><circle cx="100" cy="100" r="8.5" fill="#fff"/><line x1="100" y1="232" x2="59.89" y2="149.76" stroke="#000" stroke-width="2.4" stroke-linecap="round"/><line x1="100" y1="232" x2="100" y2="164" stroke="#000" stroke-width="2.4" stroke-linecap="round"/><line x1="100" y1="232" x2="140.11" y2="149.76" stroke="#000" stroke-width="2.4" stroke-linecap="round"/></mask></defs><rect width="200" height="250" fill="#10201C" mask="url(#m)"/><circle cx="100" cy="100" r="7" fill="#F5B32E"/></svg><p class="wm"><b>yourway</b> <span>gcc</span></p></div>
+  <h1>One guide for the whole Gulf</h1>
+  <p class="scan">Scan with your phone camera</p>
+  <div class="row">
+    <div class="card"><img src="qr-film.png" alt="QR code: watch the film"><div><b>Watch the film</b><span>See it in action</span></div></div>
+    <div class="card"><img src="qr-linkedin.png" alt="QR code: LinkedIn"><div><b>LinkedIn</b><span>Mohammed Baqer</span></div></div>
+    <div class="card"><img src="qr-contact.png" alt="QR code: save contact"><div><b>Save my contact</b><span>Email and details</span></div></div>
   </div>
-
-  <footer>
-    <p class="who"><b>Mohammed Baqer</b> · Founder &amp; Project Lead</p>
-    <div class="partner"><p>In partnership with</p><img src="credimax.png" alt="CrediMax"></div>
-  </footer>
+  <footer><p>In partnership with</p><img src="credimax.png" alt="CrediMax"></footer>
 </div>
 <script>
-  // keep the screen awake and the film playing on the stand
   let lock=null;
   async function awake(){ try{ if('wakeLock' in navigator && !lock){ lock=await navigator.wakeLock.request('screen'); lock.addEventListener('release',()=>{lock=null}); } }catch(e){} }
-  const v=document.getElementById('film');
-  function play(){ v.muted=true; const p=v.play(); if(p&&p.catch)p.catch(()=>{}); }
-  document.addEventListener('visibilitychange',()=>{ if(!document.hidden){ awake(); play(); } });
-  ['touchend','click'].forEach(e=>document.addEventListener(e,()=>{ awake(); play(); },{passive:true}));
-  awake(); play();
+  document.addEventListener('visibilitychange',()=>{ if(!document.hidden) awake(); });
+  ['touchend','click'].forEach(e=>document.addEventListener(e,awake,{passive:true}));
+  awake();
 </script>
 </body>
 </html>
